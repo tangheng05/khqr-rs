@@ -5,6 +5,15 @@ behaviour can change in any release, including a patch: 0.1.1 both raised the
 minimum Rust version and made the decoder reject payloads it used to accept.
 Pin `"=0.4.2"` if you would rather review each change.
 
+## Unreleased
+
+### Security
+
+- Updated dependencies to clear RUSTSEC-2026-0649, RUSTSEC-2026-0650 and
+  RUSTSEC-2026-0659 in `serde_json`, and to move off yanked `serde` and
+  `pin-project-lite` releases. `khqr-api` now requires `serde_json >= 1.0.157`
+  and `serde >= 1.0.230`.
+
 ## 0.4.2
 
 ### Security
